@@ -112,7 +112,6 @@ class HomePage extends StatelessWidget {
                       IconButton(
                         icon: const Icon(Icons.delete, color: Colors.red),
                         onPressed: () async {
-                          // Show confirmation dialog before deleting
                           final confirm = await showDialog<bool>(
                             context: context,
                             builder: (context) => AlertDialog(
